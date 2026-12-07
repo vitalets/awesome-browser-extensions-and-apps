@@ -53,6 +53,7 @@
 ## Examples
 * [Official WebExtension Example for Firefox](https://github.com/Standard8/example-webextension) <sub><img src="https://img.shields.io/github/stars/Standard8/example-webextension?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Standard8/example-webextension?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Example repository containing templates and good practices for creating a WebExtension for Firefox.
 * [webextensions-examples](https://github.com/mdn/webextensions-examples) <sub><img src="https://img.shields.io/github/stars/mdn/webextensions-examples?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/mdn/webextensions-examples?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Example Firefox add-ons created using the WebExtensions API. Maintained by the MDN team at Mozilla.
+* [Emojery](https://github.com/khasky/emojery) <sub><img src="https://img.shields.io/github/stars/khasky/emojery?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/khasky/emojery?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Manifest V3 extension for Chrome, Firefox and Edge built with WXT and Preact: content scripts on many sites, a popup and an offline queue.
 
 ## Stores
 * [Chrome Web Store](https://chrome.google.com/webstore)
