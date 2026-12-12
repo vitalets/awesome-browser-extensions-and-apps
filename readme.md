@@ -40,6 +40,7 @@
 * [chrome-webstore-manager](https://github.com/pastak/chrome-webstore-manager) <sub><img src="https://img.shields.io/github/stars/pastak/chrome-webstore-manager?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/pastak/chrome-webstore-manager?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - managing Chrome Web Store items from Node.js.
 * [chrome-extension-downloader.com](http://chrome-extension-downloader.com/) - online service to download CRX from Chrome Web Store.
 * [crxviewer](https://github.com/Rob--W/crxviewer) <sub><img src="https://img.shields.io/github/stars/Rob--W/crxviewer?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Rob--W/crxviewer?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - view Chrome, Opera or Firefox extensions content without installing it.
+* [Extenshi Catalog](https://catalog.extenshi.io/) - Check published extensions’ permissions and compare store listings across Chrome, Firefox and Edge.
 
 ## Documentation
 * [Chrome Extensions API](https://developer.chrome.com/extensions/api_index)
