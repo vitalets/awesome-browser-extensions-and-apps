@@ -64,6 +64,8 @@
 * [The Future of Developing Firefox Add-ons](https://blog.mozilla.org/addons/2015/08/21/the-future-of-developing-firefox-add-ons/) - official blog post introducing WebExtensions in Firefox
 * [Setting up Chrome extensions with a free trial period](http://www.nuanced.it/2016/09/setting-up-chrome-extensions-with-free.html) - This blog post will be helpful for those who are looking to set up a free trial period for their Chrome extension hosted in the Chrome web store.
 
+* [Your MV3 Service Worker Will Die Mid-Session: Persist the Tab Cache, Not Just the Sessions](https://dev.to/alapha888/your-mv3-service-worker-will-die-mid-session-persist-the-tab-cache-not-just-the-sessions-2872) - Practical notes on surviving Manifest V3 service worker termination by persisting session state and per-tab caches instead of keeping them in memory.
+
 ## Videos
 Contribute some ;)
 
